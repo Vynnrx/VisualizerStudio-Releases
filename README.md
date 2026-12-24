@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://masvynsyn.my.id" alt="Visualizer Studio Logo" width="110" />
+  <img src="screenshots/app.png" alt="Visualizer Studio Logo" width="110" />
   <h1>Visualizer Studio</h1>
   <p><strong>Aplikasi Android Pembuat Audio Visualizer, Efek Reverb/Slowed, dan Animasi Lirik</strong></p>
 
@@ -66,8 +66,8 @@ Repositori ini digunakan khusus untuk distribusi rilis resmi **Visualizer Studio
 Dapatkan update fitur terbaru, karya musik remix, dan proyek kreatif lainnya dengan mengunjungi website resmi serta mengikuti media sosial **Masvyn Syn** (`@masvyn.syn`):
 
 * 🌐 **Official Website:** [masvynsyn.my.id](https://masvynsyn.my.id)
-* 🎵 **TikTok:** `@masvyn.syn` *(tautan tersedia di website resmi)*
-* ▶️ **YouTube & Spotify:** **Masvyn Syn** *(tautan tersedia di website resmi)*
+* 🎵 **TikTok:** `@masvyn.syn`
+* ▶️ **YouTube & Spotify:** **Masvyn Syn**
 
 ---
 
@@ -80,4 +80,4 @@ Dapatkan update fitur terbaru, karya musik remix, dan proyek kreatif lainnya den
 
 ## 💬 Laporan Bug & Masukan
 
-Menemukan kendala saat memasang atau menjalankan aplikasi? Silakan laporkan melalui tab **[Issues](../../issues)** dengan menyertakan tipe HP, versi Android, dan detail kendala yang dialami, atau bisa kunjungi website resmi Masvyn Syn > (https://masvynsyn.my.id)
+Menemukan kendala saat memasang atau menjalankan aplikasi? Silakan laporkan melalui tab **[Issues](../../issues)** dengan menyertakan tipe HP, versi Android, dan detail kendala yang dialami, atau bisa kunjungi website resmi **Masvyn Syn** > [masvynsyn.my.id](https://masvynsyn.my.id)
