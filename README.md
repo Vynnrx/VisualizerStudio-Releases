@@ -26,7 +26,7 @@
         <sub><b>Preset Animasi Lirik</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/preview-3.png" width="200" alt="Efek Reverb & EQ" /><br />
+        <img src="screenshots/preview-3.jpg" width="200" alt="Efek Reverb & EQ" /><br />
         <sub><b>Efek Reverb & EQ 10-Band</b></sub>
       </td>
       <td align="center">
