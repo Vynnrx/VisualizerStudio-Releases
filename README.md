@@ -18,11 +18,11 @@
   <table>
     <tr>
       <td align="center">
-        <img src="screenshots/preview-1.png" width="200" alt="Pemutar Utama" /><br />
+        <img src="screenshots/preview-1.jpg" width="200" alt="Pemutar Utama" /><br />
         <sub><b>Pemutar & Kanvas Utama</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/preview-2.png" width="200" alt="Preset Animasi Lirik" /><br />
+        <img src="screenshots/preview-2.jpg" width="200" alt="Preset Animasi Lirik" /><br />
         <sub><b>Preset Animasi Lirik</b></sub>
       </td>
       <td align="center">
@@ -30,7 +30,7 @@
         <sub><b>Efek Reverb & EQ 10-Band</b></sub>
       </td>
       <td align="center">
-        <img src="screenshots/preview-4.png" width="200" alt="Visualizer Bars" /><br />
+        <img src="screenshots/preview-4.jpg" width="200" alt="Visualizer Bars" /><br />
         <sub><b>Kustomisasi Visualizer</b></sub>
       </td>
     </tr>
