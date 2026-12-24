@@ -63,11 +63,11 @@ Repositori ini digunakan khusus untuk distribusi rilis resmi **Visualizer Studio
 
 ## 🌐 Terhubung dengan Masvyn Syn
 
-Dapatkan update fitur terbaru, karya musik remix, dan proyek kreatif lainnya dengan mengunjungi website resmi serta mengikuti media sosial **Masvyn Syn** (`@masvyn.syn`):
+Dapatkan update fitur terbaru, karya musik remix, dan proyek kreatif lainnya dengan mengunjungi website resmi serta mengikuti media sosial **Masvyn Syn**:
 
 * 🌐 **Official Website:** [masvynsyn.my.id](https://masvynsyn.my.id)
-* 🎵 **TikTok:** `@masvyn.syn`
-* ▶️ **YouTube & Spotify:** **Masvyn Syn**
+* 🎵 **TikTok:** **`@masvyn.syn`**
+* ▶️ **YouTube & Platform Musik Lainnya:** **`Masvyn Syn`**
 
 ---
 
@@ -80,4 +80,4 @@ Dapatkan update fitur terbaru, karya musik remix, dan proyek kreatif lainnya den
 
 ## 💬 Laporan Bug & Masukan
 
-Menemukan kendala saat memasang atau menjalankan aplikasi? Silakan laporkan melalui tab **[Issues](../../issues)** dengan menyertakan tipe HP, versi Android, dan detail kendala yang dialami, atau bisa kunjungi website resmi **Masvyn Syn** > [masvynsyn.my.id](https://masvynsyn.my.id)
+Menemukan kendala saat memasang atau menjalankan aplikasi? Silakan laporkan melalui tab **[Issues](../../issues)** dengan menyertakan tipe HP, versi Android, dan detail kendala yang dialami, atau bisa kunjungi website resmi **`Masvyn Syn`** > [masvynsyn.my.id](https://masvynsyn.my.id)
