@@ -27,11 +27,11 @@
       </td>
       <td align="center">
         <img src="screenshots/preview-3.jpg" width="200" alt="Efek Reverb & EQ" /><br />
-        <sub><b>Kustomisasi Visualizer</b></sub>
+        <sub><b>Efek Reverb & EQ 10-Band</b></sub>
       </td>
       <td align="center">
         <img src="screenshots/preview-4.jpg" width="200" alt="Visualizer Bars" /><br />
-        <sub><b>Efek Reverb & EQ 10-Band</b></sub>
+        <sub><b>Kustomisasi Visualizer</b></sub>
       </td>
     </tr>
   </table>
